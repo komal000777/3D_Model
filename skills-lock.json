@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "tailwind-css-patterns": {
+      "commit": "fe73fb33a09ee6562eeec7415a3f9a3bcf795177",
+      "computedHash": "9f84955f461d236a7ec7adf52934ce8389406f2d28e63b7e25bd2d134d5e50d2",
+      "skillPath": "plugins/developer-kit-typescript/skills/tailwind-css-patterns/SKILL.md",
+      "source": "giuseppe-trisciuoglio/developer-kit",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
